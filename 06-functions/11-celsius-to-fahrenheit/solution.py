@@ -1,0 +1,8 @@
+"""تبدیل سانتی‌گراد به فارنهایت"""
+
+def celsius_to_fahrenheit(celsius):
+    return celsius * 9 / 5 + 32
+
+
+if __name__ == "__main__":
+    print(celsius_to_fahrenheit(float(input())))
